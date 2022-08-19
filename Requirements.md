@@ -1,4 +1,4 @@
-# Functional Properties
+## Functional Properties
 1. Entertainment
     1. When the application is on, the system shall place a Goose character on the screen.
     2. The system shall allow the user to customize the accessories the Goose is wearing.
@@ -17,7 +17,7 @@
         2. The system shall interact with the user via the Goose character by creating windows containing productivity-related motivational messages.
     5. The user can dismiss the Greedy Goose notification banner to prevent the Goose from doing 2.2.4 if the user would like to continue using unproductive applications.
 
-# Non-functional Properties
+## Non-functional Properties
 
 1. Privacy: Our system will track data, such as screen time, and control access to the inputs and outputs of the user’s phone. Given the app’s functionality, the user should be able to control what applications our system has access to and what phone functionalities our application can manage.
     1. Phone access (i.e. sound, touch screen, display) should be user prompted.
