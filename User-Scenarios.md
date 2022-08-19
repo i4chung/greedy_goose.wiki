@@ -9,6 +9,6 @@ Greedy Goose has an “Entertainment Mode '' that can be set on the first page. 
 
 ![sequence diagram_2](https://user-images.githubusercontent.com/34329462/185549755-846822d8-4105-4f27-bc13-8b9aef6ff9eb.jpg)
 
-### Mockups
+## Mockups
 
 ![image](https://user-images.githubusercontent.com/34329462/185550492-b6f95dc4-20d3-41c1-b7ef-e27353b32d4c.png)
