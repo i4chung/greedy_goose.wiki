@@ -4,7 +4,7 @@ This project is part of CS446 - Software Design and Architectures - course asses
 
 Collaborators: Anna Lok, Claudia Marin, Insung Chung, Naomy Sabo, Steph Hsu, Tony Wu
 
-## Development Reports
+## Development Process
 1. [Introduction](Introduction)
 1. [Requirements](Requirements)
 1. [User Scenarios](User-Scenarios)
