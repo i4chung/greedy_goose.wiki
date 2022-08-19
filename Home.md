@@ -15,7 +15,7 @@ Collaborators: Anna Lok, Claudia Marin, Insung Chung, Naomy Sabo, Steph Hsu, Ton
 
 ### Entertainment mode
 
-#### Summon Mr. Goose
+#### Call Mr. Goose
 
 You can call Mr. Greedy Goose by clicking on the "ENTERTAINMENT MODE" button in the home page!
 
