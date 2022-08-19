@@ -9,7 +9,6 @@ Collaborators: Anna Lok, Claudia Marin, Insung Chung, Naomy Sabo, Steph Hsu, Ton
 1. [Requirements](Requirements)
 1. [Analysis & Design](Analysis-Design)
 1. [Implementation](Implementation)
-1. [Testing](Testing)
 
 ## Usage
 
