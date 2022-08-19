@@ -1,9 +1,5 @@
 This page describes our decision on usage of specific architecture styles and class implementations.
 
-## Class Diagram
-![Class Diagram](https://user-images.githubusercontent.com/34329462/185553009-d2d94185-58df-4adf-a5cb-f8404a30c6fe.jpg)
-
-
 ## MVVM
 
 ![image](https://user-images.githubusercontent.com/34329462/185553446-8c27ce68-806d-45aa-844f-b7e831ceb64e.png)
@@ -27,3 +23,6 @@ In Greedy Goose, the first component is our SharedPreferenceLiveData class. This
 This architectural style helps achieve our functional and non-functional requirements. Firstly, Repository style allows us to successfully implement functional requirement 2.1.1.3, allowing the user to collect goose eggs. Collecting these goose eggs would be redundant if the number collected in a previous session of the application could not persist when the user began another session later on. The Repository style leverages local storage to save the current state of the user, such as number of eggs collected, so they do not have to start over each time they reopen the application. Secondly, it allows us to successfully implement non-functional requirement 3.1, privacy. For instance, permission settings, such as if the application can use the user’s screen, are in local storage. It can be verified that the application does in fact ask for permission from the user before displaying a goose on their screen, in or outside of the application scope. These preferences can be retrieved and checked before launching an operation that could potentially invade the user’s privacy, in this case taking control of their screen without permission. Furthermore, since our application is the only manager of this repository, we are in full control of what information is stored. As such, only necessary information, such as the theme and egg count are stored, and not other private information of the user.
 
 Our decision to use this particular architectural style over others is justified. A limitation of the Repository style is that it is difficult to distribute data between different platforms. If there are multiple copies of the data, they must be kept in sync. However, since our application only requires one copy for each user, and data does not need to be distributed or shared amongst different users for our use cases, this limitation is not relevant to Greedy Goose. Our choice in using this style is also justified because each component in our application does not need to store and manage its own copy of the data, but rather simply needs to refer to our central repository to obtain all information required. Furthermore, all components can use the same model to access the data, which is our SPLDAccessModel. This allows for centralized management from the SPLDAccessModel, to help with concurrency control and reducing inconsistencies between different components, as the model can only be affected by one call from one place at a time.
+
+## Class Diagram
+![Class Diagram](https://user-images.githubusercontent.com/34329462/185553009-d2d94185-58df-4adf-a5cb-f8404a30c6fe.jpg)
