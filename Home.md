@@ -13,6 +13,18 @@ Collaborators: Anna Lok, Claudia Marin, Insung Chung, Naomy Sabo, Steph Hsu, Ton
 
 ## Usage
 
+### Entertainment mode
+
+1. goose interaction
+2. goose decoration
+
+### productivity mode
+
+1. setting timer
+2. select unproductive app
+3. start timer > show notification
+4. show timer only runs when unproductive app is running
+5. show goose popup on timer expire
 
 ## Releases
 [Version 1.0](https://github.com/IChung14/greedy_goose/raw/master/greedy_goose.apk)
