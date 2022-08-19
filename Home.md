@@ -1,10 +1,10 @@
-Welcome to the Greedy Goose Development Report!
+Welcome to the Greedy Goose wiki!
 
 This project is part of CS446 - Software Design and Architectures - course assessment from University of Waterloo.
 
 Collaborators: Anna Lok, Claudia Marin, Insung Chung, Naomy Sabo, Steph Hsu, Tony Wu
 
-## Project Details
+## Development Reports
 1. [Introduction](Introduction)
 1. [Requirements](Requirements)
 1. [User Scenarios](User-Scenarios)
