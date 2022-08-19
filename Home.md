@@ -18,7 +18,7 @@ Collaborators: Anna Lok, Claudia Marin, Insung Chung, Naomy Sabo, Steph Hsu, Ton
 1. goose interaction
 2. goose decoration
 
-### productivity mode
+### Productivity mode
 
 1. setting timer
 2. select unproductive app
