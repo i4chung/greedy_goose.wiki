@@ -7,7 +7,7 @@ Collaborators: Anna Lok, Claudia Marin, Insung Chung, Naomy Sabo, Steph Hsu, Ton
 ## Project Details
 1. [Introduction](Introduction)
 1. [Requirements](Requirements)
-1. [User Scenarios](User Scenarios)
+1. [User Scenarios](User-Scenarios)
 1. [Analysis & Design](Analysis-Design)
 1. [Implementation](Implementation)
 
