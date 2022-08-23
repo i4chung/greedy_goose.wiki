@@ -1,6 +1,6 @@
 Welcome to the Greedy Goose wiki!
 
-This project is part of CS446 - Software Design and Architectures - course assessment from University of Waterloo.
+This application is the final course project for CS446 - Software Design and Architectures at the University of Waterloo.
 
 Collaborators: Anna Lok, Claudia Marin, Insung Chung, Naomy Sabo, Steph Hsu, Tony Wu
 
