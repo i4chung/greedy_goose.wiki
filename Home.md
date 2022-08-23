@@ -9,7 +9,7 @@ Collaborators: Anna Lok, Claudia Marin, Insung Chung, Naomy Sabo, Steph Hsu, Ton
 1. [Requirements](Requirements)
 1. [User Scenarios](User-Scenarios)
 1. [Architectural Styles](architectural-styles)
-1. [Implementation & Design Patterns](Implementation)
+1. [Implementation & Design Patterns](Implementation-&-Design-Patterns)
 
 ## Usage
 
