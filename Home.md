@@ -23,16 +23,15 @@ You can call Mr. Greedy Goose by clicking on the "ENTERTAINMENT MODE" button in 
 
 #### Decorate Mr. Goose
 
-You can collect eggs from the screen and purchase decorating items from Goose Shop!
+You can collect eggs from the screen, and purchase decorating items from the Goose Shop using funds from the Goose Bank!
 
 ![Decoration](https://user-images.githubusercontent.com/34329462/185716523-36a2b3fb-61d9-4c1a-b69f-03c0dc405583.gif)
 
 
 ### Productivity mode
 
-You can set up a timer to regulate yourself with unproductive app usage!
-The timer will only tick when you are on the applications that are selected to be unproductive.
-Once the timer expires, Mr. Goose will aggressively annoy you to alarm you that you've used up all your free time!
+You can set up a timer to regulate unproductive application usage!
+The timer will only decrease when you are using apps you indicated as unproductive. Once the timer expires, Mr. Goose will appear and annoy you, notifying you that you've used up all your free time!
 
 ![Productivity](https://user-images.githubusercontent.com/34329462/185717342-673f8ee4-3700-45b7-b751-da224b0f7733.gif)
 
